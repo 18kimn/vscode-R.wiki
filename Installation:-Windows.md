@@ -125,3 +125,14 @@ enables the plot viewer based on httpgd in VS Code.
    ```r
    options(vsc.use_httpgd = TRUE)
    ```
+
+## Troubleshooting WSL
+
+The connection between VSCode and R may fail if an R session is started on
+Windows Subsystem for Linux (WSL/WSL2), but VSCode is started outside of the WSL
+environment (e.g. on plain Windows). For R to work, you must open VSCode _on
+WSL_ with the `code <directory>` command so that VSCode "thinks" that it is
+inside the container.
+
+See issue [#910](https://github.com/REditorSupport/vscode-R/issues/910) for
+details.
