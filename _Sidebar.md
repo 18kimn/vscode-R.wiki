@@ -5,11 +5,11 @@
   - [Linux](https://github.com/REditorSupport/vscode-R/wiki/Installation:-Linux)
 - Configuration
   - [[Extension settings]]
+  - [[Keyboard shortcuts]]
   - [[Recommended extensions and configuration]]
 - Features
   - [[R Language Service]]
   - [[Interacting with R terminals]]
-  - [[Keyboard shortcuts]]
   - [[Interactive viewers]]
   - [[Sidebar user interface]]
   - [[Plot viewer]]
