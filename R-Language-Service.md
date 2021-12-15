@@ -178,7 +178,7 @@ within the current document.
 
 ![Find references](https://user-images.githubusercontent.com/4662568/93667495-fb951780-fab8-11ea-96bf-8649b89a85d7.gif)
 
-## Document links
+### Document links
 
 `Ctrl+Click` on a file path takes the user to the referenced document.
 
