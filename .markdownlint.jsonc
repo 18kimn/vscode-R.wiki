@@ -3,9 +3,8 @@
     for syntax
 */
 {
-  // line-length is important for readability but for
-  //  links especially it gets unreasonable to do fully
-  //  Prettier is used for automatic formatting instead
+  // With Prettier auto-formatting,
+  //  line length is automatically wrapped
   "line-length": {
     "line_length": 80
   },

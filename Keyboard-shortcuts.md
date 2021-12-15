@@ -1,7 +1,3 @@
-## Built-in keyboard shortcuts
-
-## Customizing keyboard shortcuts
-
 ## Suggested keyboard shortcuts
 
 Add to `keybindings.json`:
